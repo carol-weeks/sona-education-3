@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Sona Education 3
+GenericName=Learning Apps
+Comment=ACT and SAT practice tests, for blind and sighted students
+Exec=sona-education-3
+Icon=org.sona.Education3
+Terminal=false
+Categories=Education;
+Keywords=ACT;SAT;test;practice;college;accessible;blind;
+StartupNotify=true

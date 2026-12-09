@@ -1,0 +1,138 @@
+@ sat | SAT | _SAT | Practice tests for the SAT: Reading and Writing, and Math
+T About the SAT | The SAT is a college admission test given on a computer. It has two sections: Reading and Writing, and Math. Each section is scored from 200 to 800, for a total of up to 1600.\n\nEach section has two parts, called modules. On the real test, how hard the second module is depends on how you do on the first.\n\nThe practice tests here are shorter. They are original questions in the same style, and your score is shown as a percent, not as an official SAT score. All questions here are multiple choice. On the real Math section, you also type in some answers.\n\nSAT is a trademark of the College Board, which is not involved in this app. Rules can change, so check the College Board website before your test day.
+T Using a screen reader, braille or extra time | Students with disabilities can ask the College Board for accommodations. Examples are extra time, extra breaks, a screen reader, braille, raised line drawings and large print.\n\nAsk your school counselor to help you apply. Do it early, because approval can take seven weeks or more.\n\nIn this app, go to Settings to choose no time limit, standard time, time and a half, or double time.
+T SAT tips | There is no penalty for a wrong answer, so answer every question.\n\nReading and Writing: each question has its own short text. Read the question first, so you know what to listen or look for.\n\nTransitions: decide whether the ideas agree, contrast, or show cause before you read the choices.\n\nMath: a calculator is allowed on every question. Check whether the question asks for x or for something else, such as 2x.
+= Practice test 1
+# Reading and Writing, module 1 | 12
+P Though critics first dismissed the novel as trivial, its reputation has steadily grown, and scholars now regard it as a (blank) work that changed the course of the genre.
+Which word best completes the text? | seminal | derivative | fleeting | obscure | Seminal means highly original and influential.
+P The committee's report was surprisingly (blank): in only two pages, it covered every major finding without leaving out a single important detail.
+Which word best completes the text? | concise | verbose | ambiguous | partial | Concise means brief but complete.
+P Octopuses in one study opened jars faster when they had watched another octopus do it. Octopuses that had seen only a closed jar took twice as long. Because octopuses live mostly alone, researchers had assumed that they could not learn by watching.
+What is the main idea of the text? | Octopuses may learn from others despite living alone | Octopuses prefer jars to shells | Octopuses live in large groups | Octopuses cannot open jars | The result challenges the researchers' assumption.
+P A city planted trees along ten streets. The mayor claims that the trees caused summer temperatures on those streets to drop.
+Which finding would most directly support the mayor's claim? | Similar streets without new trees showed no drop | Residents said they liked the trees | The trees cost less than expected | Temperatures rose in winter | A comparison helps rule out other causes.
+P "The sea took the pier in one night, and by noon my father was already measuring timber. He did not curse. He counted."
+The text most strongly suggests that the father is what? | Practical in the face of loss | Frightened of the sea | Careless with money | Glad that the pier is gone | He begins to rebuild at once.
+P The museum's collection of early radios (blank) visitors from around the world.
+Which choice follows the rules of Standard English? | attracts | attract | are attracting | have attracted | The subject is collection, which is singular.
+P Marine biologist Asha de Vos studies blue whales near Sri Lanka (blank) unlike most blue whales, these do not migrate long distances.
+Which choice follows the rules of Standard English? | Sri Lanka; | Sri Lanka | Sri Lanka, | Sri Lanka, and, | Two complete sentences can be joined by a semicolon. Each choice would replace the words Sri Lanka and the blank.
+P Early photographs needed exposures of several minutes. (blank), people in them rarely smile, since a smile is hard to hold.
+Which transition best completes the text? | Consequently | However | Similarly | Nevertheless | The long exposure is the cause.
+P Some birds, such as crows, use tools in the wild. (blank), New Caledonian crows bend twigs into hooks to pull insects out of bark.
+Which transition best completes the text? | For example | In contrast | Therefore | Instead | The second sentence is an example.
+P A student has these notes. Wangari Maathai founded the Green Belt Movement in Kenya in 1977. The movement has planted tens of millions of trees. Maathai won the Nobel Peace Prize in 2004.
+The student wants to stress the size of the movement's effect. Which sentence does this best? | The Green Belt Movement has planted tens of millions of trees. | Wangari Maathai was from Kenya. | Maathai won a Nobel Prize in 2004. | The movement began in 1977. | Only this choice tells how large the effect was.
+# Reading and Writing, module 2 | 12
+P Far from being (blank), the senator's decision followed months of careful study and debate.
+Which word best completes the text? | impulsive | deliberate | prudent | transparent | Far from signals the opposite of careful.
+P The two accounts of the battle are hard to (blank): one says it lasted an hour, and the other says three days.
+Which word best completes the text? | reconcile | distinguish | fabricate | repeat | To reconcile is to make them agree.
+P Text 1: Homework builds habits that help students later, whatever it does for test scores. Text 2: Reviews find little link between homework and achievement in elementary school, so young children should have none.
+How would the author of Text 1 most likely respond to Text 2? | By saying that benefits other than achievement matter | By agreeing that homework has no value | By saying that the reviews are fake | By arguing that homework raises all scores | Text 1 values habits, whatever happens to scores.
+P In a survey of 200 workers, 80 percent of those working at home said they were satisfied, compared with 65 percent of those in an office. The groups differed in age, however, and older workers tend to be more satisfied wherever they work.
+Which conclusion is best supported? | Age may explain some of the difference | Working at home causes satisfaction | Office workers are all unhappy | Age has no effect on satisfaction | The last sentence points to another explanation.
+P Because glass looks rigid but lacks the ordered structure of a crystal, physicists describe it as an amorphous solid.
+As used in the text, "amorphous" most nearly means what? | Without regular structure | Unbreakable | Liquid at room temperature | Clear | The text contrasts it with an ordered crystal.
+P Having studied the manuscript for years, (blank)
+Which choice follows the rules of Standard English? | Dr. Lee finally identified its author. | its author was finally identified by Dr. Lee. | the identification was finally made by Dr. Lee. | the manuscript's author was finally known. | The person who studied must come right after the comma.
+P The (blank) results surprised everyone on the research team.
+Which choice follows the rules, if one scientist got the results? | scientist's | scientists' | scientists | scientist | One owner takes an apostrophe and then s.
+P The festival offers three kinds of events: concerts, which are (blank) workshops, which cost ten dollars; and films.
+Which choice follows the rules of Standard English? | free; | free, | free | free: | Items that contain commas are separated by semicolons.
+P Solar panels make the most power at noon. Demand for electricity, (blank), usually peaks in the evening.
+Which transition best completes the text? | however | therefore | for instance | likewise | The two times contrast.
+P Archaeologists once believed that the settlement was abandoned because of war. Newly studied pollen shows that a severe drought began just before people left, and no weapons or burned buildings have been found. These findings suggest that (blank)
+Which choice most logically completes the text? | drought, rather than war, may have driven people away. | war caused the drought. | people never lived there. | pollen cannot be dated. | The evidence favors drought over war.
+# Math, module 1 | 16
+P -
+If 5x + 3 = 28, what is the value of 10x? | 50 | 5 | 25 | 56 | x is 5, so 10x is 50.
+A gym charges a 20 dollar joining fee plus 15 dollars a month. Which expression gives the total cost for m months? | 15m + 20 | 20m + 15 | 35m | 15(m + 20) | The fee is paid once.
+What is the y-intercept of the line y = -3x + 8? | 8 | -3 | 3 | -8 | It is the value of y when x is zero.
+A phone's price rose from 400 dollars to 460 dollars. What was the percent increase? | 15 percent | 60 percent | 13 percent | 46 percent | 60 divided by 400 is 0.15.
+If x + y = 12 and x - y = 4, what is the value of xy? | 32 | 48 | 8 | 24 | x is 8 and y is 4.
+Which is equivalent to (x + 4)(x - 3)? | x squared + x - 12 | x squared - x - 12 | x squared + 7x - 12 | x squared + x + 12 | The middle terms are -3x and 4x.
+The numbers are 4, 8, 8, 10 and 15. What is the median? | 8 | 9 | 10 | 11 | It is the middle value in order.
+A population of 500 doubles every 3 years. What will it be after 9 years? | 4,000 | 1,500 | 3,000 | 4,500 | It doubles three times: 1,000, 2,000 and 4,000.
+Two angles of a triangle are 35 and 65 degrees. What is the third angle in degrees? | 80 | 100 | 90 | 70 | 180 minus 100 is 80.
+If 3 pounds of apples cost 7.50 dollars, how much do 5 pounds cost? | 12.50 dollars | 15 dollars | 10 dollars | 22.50 dollars | One pound is 2.50 dollars.
+# Math, module 2 | 16
+P -
+What is the vertex of the parabola y = (x - 3) squared + 5? | (3, 5) | (-3, 5) | (3, -5) | (5, 3) | In the form (x - h) squared plus k, the vertex is (h, k).
+For what value of c does x squared + 6x + c = 0 have exactly one real solution? | 9 | 6 | 36 | 3 | The discriminant, 36 minus 4c, must be zero.
+The function f(x) = 200 times 1.05 to the power x models a savings account after x years. What does 1.05 mean? | It grows 5 percent a year | It grows 5 dollars a year | It starts with 105 dollars | It grows 105 percent a year | Each year multiplies the amount by 1.05.
+In a right triangle, sine of A is 3/5. What is the cosine of the other acute angle, B? | 3/5 | 4/5 | 5/3 | 3/4 | The sine of an angle equals the cosine of its complement.
+A circle is given by (x - 2) squared + (y + 1) squared = 49. What is its radius? | 7 | 49 | 2 | 24.5 | The right side is the radius squared.
+For what value of k does the system y = 2x + 3 and y = kx - 1 have no solution? | 2 | -2 | 3 | 1/2 | Parallel lines have equal slopes and different intercepts.
+Which is equivalent to the square root of 50? | 5 times the square root of 2 | 2 times the square root of 5 | 25 times the square root of 2 | 10 times the square root of 5 | 50 is 25 times 2.
+A cylinder has a radius of 3 and a height of 10. What is its volume? | 90 pi | 30 pi | 60 pi | 900 pi | Pi times 9 times 10.
+If x squared - y squared = 24 and x + y = 8, what is x - y? | 3 | 16 | 4 | 32 | x squared minus y squared is (x + y) times (x - y).
+In a poll, 52 percent support a plan, with a margin of error of 4 percent. Which conclusion is most reasonable? | Support is likely between 48 and 56 percent | Support is exactly 52 percent | A majority certainly supports it | Only 4 percent oppose it | Subtract and add the margin of error.
+= Practice test 2
+# Reading and Writing, module 1 | 12
+P The new alloy is remarkably (blank): engineers bent it thousands of times, and each time it returned to its original shape.
+Which word best completes the text? | resilient | brittle | rigid | porous | Resilient things spring back.
+P Although the two species look alike, their behavior is (blank): one hunts alone at night, while the other hunts in packs by day.
+Which word best completes the text? | distinct | identical | predictable | instinctive | Their habits are clearly different.
+P Researchers played recordings to sleeping adults. Those who heard foreign words paired with their meanings later guessed the meanings better than chance, but only if each word had been played during a certain phase of slow brain waves.
+Which statement is best supported? | Some learning in sleep may depend on timing | Adults learn best while asleep | Sleepers cannot hear words | All brain waves aid learning | The effect came only in one phase.
+P "Aunt Inez kept her letters in a flour tin, believing that no thief would ever trouble to bake."
+What does the text mainly reveal about Aunt Inez? | Her humorous, peculiar logic | Her love of baking | Her great wealth | Her fear of mail | She hides letters where a thief would not look.
+P A biologist proposes that moths on one island lost the ability to fly because the island has no predators.
+Which finding would most weaken the proposal? | Moths on a nearby island with no predators still fly | The flightless moths are very heavy | The island has many plants | The moths are active at night | If the idea were right, those moths should be losing flight too.
+P Neither the coach nor the players (blank) ready for the storm that struck at halftime.
+Which choice follows the rules of Standard English? | were | was | is | has been | The verb agrees with the nearer subject, players.
+P When the bridge opened in 1932, it (blank) the longest of its kind in the world.
+Which choice follows the rules of Standard English? | was | is | will be | has been | The past date calls for the past tense.
+P The recipe calls for one unusual ingredient (blank) dried hibiscus flowers.
+Which punctuation best completes the text? | a colon | a semicolon | a period | no punctuation | A colon introduces what the sentence has promised.
+P Composting reduces waste sent to landfills. (blank), it produces rich soil for gardens.
+Which transition best completes the text? | Moreover | However | Otherwise | By contrast | It adds a second benefit.
+P A student has these notes. The Amazon is about 4,000 miles long. The Nile is about 4,130 miles long. The Amazon carries far more water than any other river.
+The student wants to stress a difference between the rivers. Which sentence does this best? | While the Nile is longer, the Amazon carries far more water. | The Nile is about 4,130 miles long. | Both rivers are very long. | The Amazon is a river. | Only this sentence contrasts the two.
+# Reading and Writing, module 2 | 12
+P The historian's argument, though elegant, remains (blank), since no document has yet been found to confirm it.
+Which word best completes the text? | speculative | conclusive | redundant | impartial | Without proof it is only a theory.
+P Rather than (blank) the dispute, the mediator's blunt remarks made both sides angrier.
+Which word best completes the text? | defusing | inflaming | observing | prolonging | To defuse is to calm.
+P Languages spoken at high altitude more often use ejective sounds, which are made with a burst of compressed air. One linguist suggests that thin air makes these sounds easier to produce. Others reply that related languages may simply have inherited the sounds from a shared ancestor.
+What is the purpose of the last sentence? | To present another explanation | To prove that the linguist is right | To define a term | To describe a method | It offers inheritance as a cause.
+P "He praised the soup, the bread, the spoon, and then, having run out of things that were not the meat, fell silent."
+The text implies that the speaker thinks what? | The meat was bad | The soup was bad | The meal was perfect | The spoon was valuable | He praises everything but the meat.
+P In a trial, plants that were given music grew taller than plants in silence. But the speakers also gave off heat.
+Which change would most improve the trial? | Giving the silent plants an equal source of heat | Playing louder music | Using fewer plants | Measuring only the tallest plant | It would remove heat as another cause.
+P The poet Gwendolyn (blank) was the first Black writer to win a Pulitzer Prize.
+Which choice follows the rules of Standard English? | Brooks | Brooks, | Brooks; | Brooks: | No comma should separate the subject from its verb.
+P The engineers tested the pump, recorded the data, and (blank) a report.
+Which choice follows the rules of Standard English? | wrote | writing | to write | had been writing | The three verbs should match.
+P Coral reefs cover less than one percent of the ocean floor, (blank) they shelter about a quarter of all sea species.
+Which word best completes the text? | yet | so | for | or | The two facts contrast.
+P The first trial failed. The team changed the mixture and tried again. (blank), after thirty attempts, the glue held.
+Which transition best completes the text? | Finally | Meanwhile | For instance | Conversely | It marks the end of a series.
+P Bees visiting flowers treated with caffeine returned more often and recruited more bees, even when the flowers held less sugar than others nearby. This suggests that caffeine may lead bees to (blank)
+Which choice most logically completes the text? | overvalue a poorer source of food. | avoid flowers entirely. | find the sweetest flowers. | stop recruiting other bees. | They favor flowers that hold less sugar.
+# Math, module 1 | 16
+P -
+If 2(x - 4) = 10, what is x? | 9 | 7 | 1 | 3 | x minus 4 is 5.
+A taxi charges 3 dollars plus 2 dollars per mile. How many miles can you ride for 17 dollars? | 7 | 10 | 8.5 | 6 | 14 divided by 2 is 7.
+Which inequality describes "at least 18"? | x is greater than or equal to 18 | x is less than or equal to 18 | x is greater than 18 | x is less than 18 | At least includes 18 itself.
+What is 30 percent of 250? | 75 | 30 | 85 | 750 | 0.3 times 250.
+If f(x) = x squared - 4x, what is f(-1)? | 5 | -3 | 3 | -5 | 1 plus 4 is 5.
+A line has a slope of 1/2 and passes through (4, 5). What is its y-intercept? | 3 | 5 | 2 | 7 | 5 equals 2 plus b, so b is 3.
+Of 60 students, 24 play an instrument. If one is chosen at random, what is the probability that the student does not? | 3/5 | 2/5 | 1/2 | 2/3 | 36 out of 60 is 3/5.
+Which is equal to x to the fifth times x cubed? | x to the eighth | x to the fifteenth | x squared | 2x to the eighth | Add the exponents.
+A map uses 1 inch for 25 miles. How many miles are 3.5 inches? | 87.5 | 75 | 28.5 | 100 | 3.5 times 25.
+The legs of a right triangle are 8 and 15. What is the hypotenuse? | 17 | 23 | 12 | 19 | 64 plus 225 is 289, whose square root is 17.
+# Math, module 2 | 16
+P -
+What are the solutions of x squared = 3x + 10? | 5 and -2 | -5 and 2 | 10 and -1 | 3 and 10 | It factors as x minus 5, times x plus 2.
+What is the sum of the solutions of 2x squared - 8x + 3 = 0? | 4 | 8 | 3/2 | -4 | The sum is negative b over a, which is 8/2.
+A car worth 20,000 dollars loses 10 percent of its value each year. What is it worth after 2 years? | 16,200 dollars | 16,000 dollars | 18,000 dollars | 17,100 dollars | 20,000 times 0.9 times 0.9.
+If (x + 2) is a factor of x squared + kx - 6, what is k? | -1 | 1 | -5 | 5 | Putting in x = -2 gives 4 - 2k - 6 = 0.
+A central angle of 60 degrees is in a circle of radius 6. How long is its arc? | 2 pi | 6 pi | pi | 12 pi | It is one sixth of the circumference, 12 pi.
+If the system 2x + 3y = 6 and 4x + ky = 12 has infinitely many solutions, what is k? | 6 | 3 | 12 | -6 | The second equation is twice the first.
+What is 150 degrees in radians? | 5 pi / 6 | 2 pi / 3 | 3 pi / 4 | 6 pi / 5 | 150 over 180 is 5/6.
+For x not equal to 3, which is equal to (x squared - 9) / (x - 3)? | x + 3 | x - 3 | x squared - 3 | x + 9 | The top factors as x minus 3, times x plus 3.
+Adding 10 to every number in a list does what to its standard deviation? | Leaves it unchanged | Adds 10 | Multiplies it by 10 | Adds the square root of 10 | The spread stays the same.
+What is the minimum value of y = x squared - 6x + 14? | 5 | 3 | 14 | -4 | It equals (x - 3) squared plus 5.
